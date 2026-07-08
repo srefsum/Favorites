@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Favorites Editor: dev server",
+      "type": "shell",
+      "command": "python3",
+      "args": ["dev/dev-server.py"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "favorites-dev",
+        "pattern": {
+          "regexp": "."
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^Serving on",
+          "endsPattern": "^Serving on"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Favorites Editor: open",
+      "type": "shell",
+      "command": "echo Open http://127.0.0.1:8765/index.html in Simple Browser (Cmd/Ctrl+Shift+P -> Simple Browser: Show)",
+      "dependsOn": ["Favorites Editor: dev server"],
+      "dependsOrder": "sequence",
+      "problemMatcher": []
+    }
+  ]
+}

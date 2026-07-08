@@ -1,0 +1,89 @@
+<opml version="1.0">
+  <head title="Favorites">
+    <expansionState></expansionState>
+  </head>
+  <body>
+    <outline icon="html/images/NRK_Coreblue600.png" text="NRK">
+      <outline URL="https://lyd.nrk.no/nrk_radio_alltid_nyheter_aac_l.xspf" icon="/imageproxy/http%3A%2F%2F192.168.86.48%2Fserve%3Fdirectory%3Dimages%26file%3DNRKNyheter_stacked_light_RGB.png" text="Altid nyheter" type="audio" />
+      <outline URL="https://lyd.nrk.no/nrk_radio_p1_ostlandssendingen_aac_h.m3u" icon="html/images/NRK/NRK_P1_Stacked_light_RGB.png" text="NRK P1" type="audio" />
+      <outline URL="https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1pluss_mp3_h" icon="html/images/NRK/NRK_P1p_title-below-on-light_RGB.png" text="NRK P1+" type="audio" />
+      <outline URL="https://lyd.nrk.no/nrk_radio_p2_aac_h.m3u" icon="html/images/NRK/NRK_P2_stacked_light_RGB.png" text="NRK P2" type="audio" />
+      <outline URL="https://lyd.nrk.no/nrk_radio_p3_aac_h.m3u" icon="html/images/NRK/NRKP3_stacked_RGB.png" text="NRK P3" type="audio" />
+      <outline URL="https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p3musikk_mp3_h" icon="html/images/NRK/NRK_P13_title-below-on-light_RGB.png" text="NRK P13" type="audio" />
+      <outline URL="https://lyd.nrk.no/nrk_radio_klassisk_aac_h.m3u" icon="html/images/NRK/NRK_Klassisk_stacked_light_RGB.png" text="NRK Klassisk" type="audio" />
+      <outline URL="https://lyd.nrk.no/nrk_radio_sport_mp3_h.xspf" icon="html/images/NRK/NRK_Sport_title-below-on-dark_RGB.png" text="NRK Sport" type="audio" />
+      <outline URL="https://cdn0-47115-liveicecast0.dna.contentdelivery.net/p1_dk13_mp3_h" icon="html/images/NRK/NRK_Jazz_title-below-on-light_RGB.png" text="NRK Jazz" type="audio" />
+      <outline URL="https://cdn0-47115-liveicecast0.dna.contentdelivery.net/mp3_mp3_h" icon="html/images/NRK/NRKmP3_title-below_RGB.png" text="NRK mp3" type="audio" />
+    </outline>
+    <outline icon="html/images/P4gruppen.png" text="P4 Gruppen">
+      <outline URL="https://nrj.p4groupaudio.com/NRJ_AH" icon="html/images/P4/NRJ.png" text="NRJ" type="audio" />
+      <outline URL="https://p4.p4groupaudio.com/P04_AH" icon="html/images/P4/P4.png" text="P4 Lyden av Norge" type="audio" />
+      <outline URL="https://p5.p4groupaudio.com/P05_AH" icon="html/images/P4/P5.png" text="P5 Hits" type="audio" />
+      <outline URL="https://p5n.p4groupaudio.com/P05AMH" icon="https://ddjh0q34m0xak.cloudfront.net/mmo/channelimages/a22de85b-3a63-412d-97cb-3be3e54856f9.png?w=120" text="P5 Nonstop Hits" type="audio" />
+      <outline URL="https://p6.p4groupaudio.com/P06_AH" icon="html/images/P4/P6.png" text="P6 Rock" type="audio" />
+      <outline URL="https://p7.p4groupaudio.com/P07_AH" icon="html/images/P4/P7.png" text="P7 Klem" type="audio" />
+      <outline URL="https://p8.p4groupaudio.com/P08_AH" icon="html/images/P4/P8.png" text="P8 Pop" type="audio" />
+      <outline URL="https://p9.p4groupaudio.com/P09_AH" icon="html/images/P4/P9.png" text="P9 Retro" type="audio" />
+      <outline URL="https://p10.p4groupaudio.com/P10_AH" icon="html/images/P4/P10.png" text="P10 Country" type="audio" />
+      <outline URL="https://p11.p4groupaudio.com/P11_MH" icon="https://ddjh0q34m0xak.cloudfront.net/mmo/channelimages/92240dff-c4c0-48a6-9a20-66f79b78b6f0.png?w=120" text="P11 Dance" type="audio" />
+      <outline URL="https://p12.p4groupaudio.com/P12_MH" icon="https://ddjh0q34m0xak.cloudfront.net/mmo/channelimages/e09a5521-ea0d-4843-b440-ee45efef2c80.png?w=120" text="P12 Hitmix" type="audio" />
+    </outline>
+    <outline icon="html/images/RadioNorge/Radio-Norge-farget-bakgrunn-1.png" text="Radio Norge">
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s84118&amp;formats=aac,ogg,mp3,wmpro,wma,wmvoice&amp;partnerId=15&amp;serial=17893033fe155cfb5d038087d25c80cf" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs84118%2Fimages%2Flogoq.jpg%3Ft%3D155038/image.jpg" text="Radio Norge 103.9 (Euro Hits)" type="audio" />
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s286344&amp;formats=aac,ogg,mp3,wmpro,wma,wmvoice&amp;partnerId=15&amp;serial=17893033fe155cfb5d038087d25c80cf&amp;filter=s:~V:country" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs286344%2Fimages%2Flogoq.jpg%3Ft%3D23/image.jpg" text="Vinyl (Classic Hits)" type="audio" />
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s286343&amp;formats=aac,ogg,mp3,wmpro,wma,wmvoice&amp;partnerId=15&amp;serial=17893033fe155cfb5d038087d25c80cf&amp;filter=s:~T:country" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs286343%2Fimages%2Flogoq.jpg%3Ft%3D151901/image.jpg" text="Topp 40 (Top 40 &amp; Pop Music)" type="audio" />
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s197605&amp;formats=aac,ogg,mp3,wmpro,wma,wmvoice&amp;partnerId=15&amp;serial=17893033fe155cfb5d038087d25c80cf" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs197605%2Fimages%2Flogoq.jpg%3Ft%3D24/image.jpg" text="Radio Rock 105.8 (Rock)" type="audio" />
+    </outline>
+    <outline icon="html/images/bbc.png" text="BBC">
+      <outline URL="sounds://_LIVE_bbc_radio_one" icon="https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_one/blocks-colour_600x600.png" text="Radio 1 LIVE" type="audio" />
+      <outline URL="sounds://_LIVE_bbc_radio_two" icon="https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_two/blocks-colour_600x600.png" text="Radio 2 LIVE" type="audio" />
+      <outline URL="sounds://_LIVE_bbc_radio_three" icon="https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_three/blocks-colour_600x600.png" text="Radio 3 LIVE" type="audio" />
+      <outline URL="sounds://_LIVE_bbc_radio_fourfm" icon="https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_four/blocks-colour_600x600.png" text="Radio 4 LIVE" type="audio" />
+      <outline URL="sounds://_LIVE_bbc_radio_five_live" icon="https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_five_live/blocks-colour_600x600.png" text="Radio 5 Live LIVE" type="audio" />
+      <outline URL="sounds://_LIVE_bbc_radio_manchester" icon="https://sounds.files.bbci.co.uk/3.5.0/networks/bbc_radio_manchester/blocks-colour_600x600.png" text="Radio Manchester LIVE" type="audio" />
+      <outline URL="sounds://_LIVE_bbc_world_service" icon="/imageproxy/https%3A%2F%2Fsounds.files.bbci.co.uk%2F3.7.0%2Fnetworks%2Fbbc_world_service%2Fblocks-colour_600x600.png/image.png" text="BBC World Service" type="audio" />
+    </outline>
+    <outline icon="html/images/SVRadio.jpg" text="Sveriges Radio">
+      <outline URL="https://sverigesradio.se/topsy/direkt/132-hi-mp3.m3u" icon="html/images/SR/P1.jpg" text="P1" type="audio" />
+      <outline URL="https://sverigesradio.se/topsy/direkt/2562-hi-mp3.m3u" icon="html/images/SR/P2.jpg" text="P2" type="audio" />
+      <outline URL="https://sverigesradio.se/topsy/direkt/164-hi-mp3.m3u" icon="html/images/SR/P3.jpg" text="P3" type="audio" />
+      <outline URL="https://live1.sr.se/p4digi-aac-128" icon="html/images/SR/P4.jpg" text="P4" type="audio" />
+      <outline URL="https://sverigesradio.se/topsy/direkt/4951-hi-mp3.m3u" icon="html/images/SR/P4plus.jpg" text="P4 Plus" type="audio" />
+      <outline URL="https://live1.sr.se/p6-aac-320" icon="html/images/SR/P6.jpg" text="P6" type="audio" />
+    </outline>
+    <outline icon="html/images/DR/DR_RGB_okt2015_RT1.png" text="Danmarks Radio">
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s24860&amp;formats=aac,ogg,mp3&amp;partnerId=15&amp;serial=55d4ac8a0b4682d08620b015ec1651aa&amp;filter=s:popular" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs24860%2Fimages%2Flogoq.png/image.png" text="DR P1 90.8 (World Music)" type="audio" />
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s37197&amp;formats=aac,ogg,mp3&amp;partnerId=15&amp;serial=55d4ac8a0b4682d08620b015ec1651aa&amp;filter=s:popular" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs37197%2Fimages%2Flogoq.png/image.png" text="DR P2 Klassisk (Classical)" type="audio" />
+      <outline URL="http://live-icy.dr.dk/A/A05L.mp3.m3u" icon="html/images/DR/DRP3_logo_primaer_RGB.png" text="P3" type="audio" />
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s37309&amp;formats=aac,ogg,mp3&amp;partnerId=15&amp;serial=55d4ac8a0b4682d08620b015ec1651aa&amp;filter=s:popular" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs37309%2Fimages%2Flogoq.png/image.png" text="DR P4 København 96.5 (Euro Hits)" type="audio" />
+      <outline URL="http://opml.radiotime.com/Tune.ashx?id=s69060&amp;formats=aac,ogg,mp3&amp;partnerId=15&amp;serial=55d4ac8a0b4682d08620b015ec1651aa&amp;filter=s:popular" icon="/imageproxy/http%3A%2F%2Fcdn-profiles.tunein.com%2Fs69060%2Fimages%2Flogoq.png/image.png" text="DR P5 (Adult Hits)" type="audio" />
+    </outline>
+    <outline icon="html/images/Podcast.jpg" text="Podcasts">
+      <outline URL="spotify:show:67xMT4pHrDpqCsQLIEzEH5" icon="https://i.scdn.co/image/a41e04a7a0cae981d3724a879ca14d4a9f1c68f0" text="Liberal Halvtime" type="playlist" />
+      <outline URL="spotify:show:2r75HRXpsJraJ3Akyo8kSg" icon="https://i.scdn.co/image/ab6765630000ba8a36cf376c2898b4c2718cf9d8" text="In Good Company with Nicolai Tangen" type="playlist" />
+      <outline URL="spotify:show:5iLvWAJm2cYzpS237sPnYK" icon="https://i.scdn.co/image/ab6765630000ba8a740de52b6d1c564bf16fcb9f" text="Tut &amp; Mediekjør" type="playlist" />
+      <outline URL="spotify:show:6F16aSGEXM49ktwWScBKuK" icon="https://i.scdn.co/image/ab6765630000ba8ae3ba1657feefe43b3a607e9d" text="The Lincoln Project" type="playlist" />
+      <outline URL="spotify:show:6v3MCUSWgFc3MbnXjTKWb9" icon="https://i.scdn.co/image/ab6765630000ba8a6a667bd593156c1353edd44c" text="Podkast uten portefølje" type="playlist" />
+      <outline URL="spotify:show:3w1KT8Gh9cuSUIJ2QMjCPO" icon="https://i.scdn.co/image/e8e3d9bb43d0d79c57e9c3c7209bb63f16e0a3d1" text="Vinrådet" type="playlist" />
+      <outline URL="spotify:show:3Wl3eJoK5Y8UFaUNO07RQE" icon="https://i.scdn.co/image/ab6765630000ba8a1bb2c07621bff4a1bd750d44" text="Formuepodden" type="playlist" />
+      <outline URL="spotify:show:1vYh2nboab54EPzWIzEkZ2" icon="https://i.scdn.co/image/ab6765630000ba8a28b187dbb1ff93b8cf879caf" text="Stortingsrestauranten" type="playlist" />
+      <outline URL="spotify:show:5uxBBr1NmbOgo6Eyu6iNwq" icon="https://i.scdn.co/image/ab6765630000ba8ab6927bdbb113e09064c8f394" text="Ukrainapodden" type="playlist" />
+      <outline URL="spotify:show:5YXiAVVeZxs9SHFeWPJhfk" icon="https://i.scdn.co/image/e35de28538a4926ee20210a379601369eec0eb11" text="Minervapodden" type="playlist" />
+      <outline URL="spotify:show:05jjHQQDY3yGNir2eYE6QF" icon="https://i.scdn.co/image/ab6765630000ba8a5be4352d05271cb60dd16c81" text="Forklart" type="playlist" />
+      <outline URL="spotify:show:3mzQ3N4YRL7Bpb2lWtyRgV" icon="https://i.scdn.co/image/ab6765630000ba8ad4e4601bfd3d10b3bcf0c5c8" text="Det Store Bildet" type="playlist" />
+      <outline URL="spotify:show:0AuaHBTYQBAF85Yxtqn2Vs" icon="/imageproxy/https%3A%2F%2Fi.scdn.co%2Fimage%2Fab6765630000ba8a2493f83c72fc421553336ad3/image.png" text="E24-podden" type="playlist" />
+      <outline icon="html/images/favorites.png" text="NRK">
+        <outline URL="https://nrss.deno.dev/api/feeds/drivkraft" icon="html/images/favorites.png" text="Drivkraft" />
+        <outline URL="https://nrss.deno.dev/api/feeds/burde_vaert_pensum" icon="html/images/favorites.png" text="Burde vært pensum" />
+        <outline URL="https://nrss.deno.dev/api/feeds/historiske_kjendiser" icon="html/images/favorites.png" text="Historiske kjendiser" />
+        <outline URL="https://nrss.deno.dev/api/feeds/hvordan_moettes_dere_" icon="html/images/favorites.png" text="Hvordan møttes dere?" />
+        <outline URL="https://nrss.deno.dev/api/feeds/abels_taarn" icon="html/images/favorites.png" text="Abels tårn" />
+        <outline URL="https://sindrel.github.io/nrk-pod-feeds/rss/norsken_svensken_og_dansken.xml" icon="html/images/favorites.png" text="Norsken, Svensken og Dansken" />
+      </outline>
+      <outline URL="spotify:show:7iQXmUT7XGuZSzAMjoNWlX" icon="/imageproxy/https%3A%2F%2Fi.scdn.co%2Fimage%2Fab6765630000ba8af82cef9bcb8430f86a8ed8e0/image.png" text="The Diary Of A CEO with Steven Bartlett" type="playlist" />
+      <outline URL="spotify:show:6JbNF7AwbS5qbUDJriRFa2" icon="/imageproxy/https%3A%2F%2Fi.scdn.co%2Fimage%2Fab6765630000ba8a4c4d28ddee5a623c9af75e23/image.png" text="Ness" type="playlist" />
+      <outline URL="https://open.spotify.com/show/0wfcWCnfYeOQZYW8nZk44K?si=bdd5486ebecf4463" icon="html/images/favorites.png" text="Fryktløs" />
+      <outline URL="spotify:show:7wTuzszsARm2Mb6KwABath" icon="/imageproxy/https%3A%2F%2Fi.scdn.co%2Fimage%2Fab6765630000ba8a53d0a06c506e66a66945e2cf/image.png" text="Stavrum &amp; Eikeland" type="playlist" />
+    </outline>
+  </body>
+</opml>

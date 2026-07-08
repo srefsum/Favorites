@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorites Editor</title>
+  <link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+  <header class="toolbar">
+    <h1>Favorites Editor</h1>
+    <div class="toolbar-actions">
+      <button type="button" id="btn-add-folder" title="Add folder under selection">Add folder</button>
+      <button type="button" id="btn-add-item" title="Add item under selection">Add item</button>
+      <button type="button" id="btn-delete" title="Delete selected node" disabled>Delete</button>
+      <span class="toolbar-sep"></span>
+      <button type="button" id="btn-save" class="primary">Save</button>
+      <button type="button" id="btn-reload">Reload</button>
+    </div>
+  </header>
+
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+
+  <main class="layout">
+    <section class="panel tree-panel" aria-label="Favorites tree">
+      <h2>Tree</h2>
+      <div id="tree-root" class="tree-root"></div>
+    </section>
+
+    <section class="panel detail-panel" aria-label="Node details">
+      <h2>Details</h2>
+      <p id="no-selection" class="hint">Select a node in the tree to edit its attributes.</p>
+      <form id="detail-form" class="detail-form hidden" autocomplete="off">
+        <label>
+          Text
+          <input type="text" id="field-text" name="text" required>
+        </label>
+        <label>
+          URL
+          <input type="text" id="field-url" name="url" placeholder="https://...">
+        </label>
+        <div id="url-preview" class="preview-row hidden">
+          <a id="url-link" href="#" target="_blank" rel="noopener noreferrer">Open URL</a>
+        </div>
+        <label>
+          Icon
+          <input type="text" id="field-icon" name="icon" placeholder="html/images/...">
+        </label>
+        <div class="preview-row">
+          <img id="icon-preview" class="icon-preview" alt="" width="48" height="48">
+        </div>
+        <label>
+          Type
+          <select id="field-type" name="type">
+            <option value="">(none)</option>
+            <option value="audio">audio</option>
+            <option value="playlist">playlist</option>
+          </select>
+        </label>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/editor.js"></script>
+</body>
+</html>
