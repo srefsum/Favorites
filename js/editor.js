@@ -33,9 +33,18 @@ function setStatus(message, kind) {
   els.status.className = 'status' + (kind ? ' ' + kind : '');
 }
 
+let nextNodeId = 1;
+
+function newNodeId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+  return 'node-' + nextNodeId++ + '-' + Math.random().toString(36).slice(2, 9);
+}
+
 function createNode(attrs, children) {
   return {
-    id: crypto.randomUUID(),
+    id: newNodeId(),
     text: attrs.text || 'Untitled',
     url: attrs.url || '',
     icon: attrs.icon || '',
